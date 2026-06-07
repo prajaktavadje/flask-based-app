@@ -13,7 +13,7 @@ logging.basicConfig(
 db_config = {
     'host': 'localhost',
     'user': 'root',
-    'password': 'Surajmolke123',
+    'password': 'root123',
     'database': 'studentdb'
 }
 
